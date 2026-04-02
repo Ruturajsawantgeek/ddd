@@ -1,0 +1,10 @@
+{
+    "offline_messages": [],
+    "away_messages": {
+        "\u901a\u308a\u3059\u304c\u308a": {
+            "message": "meow",
+            "enabled": true,
+            "timestamp": 1764097976
+        }
+    }
+}

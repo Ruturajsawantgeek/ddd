@@ -1,0 +1,191 @@
+{
+    "messages": [
+        {
+            "id": "msg_6925ffb914dbd",
+            "text": "{\"text\":\"[i][color=#ff69b4]Away message set: meow[\/color][\/i]\",\"encrypted\":false,\"timestamp\":1764097976068}",
+            "user": {
+                "id": "ITXQAtdflB",
+                "name": "\u901a\u308a\u3059\u304c\u308a",
+                "pfp": "",
+                "messageIcon": "gif\/HuW2e1i.gif",
+                "nameTheme": "default"
+            },
+            "timestamp": "1764097976068",
+            "encrypted": false,
+            "date": "2025-11-25 19:12:56"
+        },
+        {
+            "id": "msg_6925ffd5321f3",
+            "text": "{\"text\":\"@\u901a\u308a\u3059\u304c\u308a hai\",\"encrypted\":false,\"timestamp\":1764098004249}",
+            "user": {
+                "id": "mEZOav3c0n",
+                "name": "vee",
+                "pfp": "https:\/\/i.pinimg.com\/736x\/89\/b0\/cd\/89b0cddea9b0a4fde10d4eb0e7ece1a8.jpg",
+                "messageIcon": "gif\/WDC9dU9.gif",
+                "nameTheme": "rainbow"
+            },
+            "timestamp": "1764098004249",
+            "encrypted": false,
+            "date": "2025-11-25 19:13:24"
+        },
+        {
+            "id": "msg_692600484807d",
+            "text": "{\"text\":\"[i][color=#00aa00]Away mode disabled[\/color][\/i]\",\"encrypted\":false,\"timestamp\":1764098119365}",
+            "user": {
+                "id": "ZMm9TFfaDn",
+                "name": "\u3072\u304d\u3053\u3082\u308a",
+                "pfp": "",
+                "messageIcon": "gif\/HuW2e1i.gif",
+                "nameTheme": "default"
+            },
+            "timestamp": "1764098119365",
+            "encrypted": false,
+            "date": "2025-11-25 19:15:19"
+        },
+        {
+            "id": "msg_692600518b702",
+            "text": "{\"text\":\"[i][color=#00aa00]Away mode disabled[\/color][\/i]\",\"encrypted\":false,\"timestamp\":1764098125949}",
+            "user": {
+                "id": "ZMm9TFfaDn",
+                "name": "\u3072\u304d\u3053\u3082\u308a",
+                "pfp": "",
+                "messageIcon": "gif\/HuW2e1i.gif",
+                "nameTheme": "default"
+            },
+            "timestamp": "1764098125949",
+            "encrypted": false,
+            "date": "2025-11-25 19:15:25"
+        },
+        {
+            "id": "msg_6926031b65519",
+            "text": "{\"text\":\"[i][color=#ff69b4]meow UwU[\/color][\/i]\",\"encrypted\":false,\"timestamp\":1764098842535}",
+            "user": {
+                "id": "UBPnq7zWVM",
+                "name": "\u540d\u7121\u3057\u3055\u3093",
+                "pfp": "",
+                "messageIcon": "gif\/HuW2e1i.gif",
+                "nameTheme": "default"
+            },
+            "timestamp": "1764098842535",
+            "encrypted": false,
+            "date": "2025-11-25 19:27:22"
+        },
+        {
+            "id": "msg_69260333effaa",
+            "text": "{\"text\":\"[i][color=#9370db]\ud83c\udfb2 I choose: dog[\/color][\/i]\",\"encrypted\":false,\"timestamp\":1764098867393}",
+            "user": {
+                "id": "UBPnq7zWVM",
+                "name": "\u540d\u7121\u3057\u3055\u3093",
+                "pfp": "",
+                "messageIcon": "gif\/HuW2e1i.gif",
+                "nameTheme": "default"
+            },
+            "timestamp": "1764098867393",
+            "encrypted": false,
+            "date": "2025-11-25 19:27:47"
+        },
+        {
+            "id": "msg_6926042835b51",
+            "text": "{\"text\":\"[i]woc[\/i]\",\"encrypted\":false,\"timestamp\":1764099104027}",
+            "user": {
+                "id": "UBPnq7zWVM",
+                "name": "\u540d\u7121\u3057\u3055\u3093",
+                "pfp": "",
+                "messageIcon": "gif\/HuW2e1i.gif",
+                "nameTheme": "default"
+            },
+            "timestamp": "1764099104027",
+            "encrypted": false,
+            "date": "2025-11-25 19:31:44"
+        },
+        {
+            "id": "msg_692607c847dba",
+            "text": "{\"text\":\"[color=#ff0000]&nbsp;&nbsp; _____      _____[\/color]<br>\\n[color=#ff0000]&nbsp;\/ _   \/ \/ \/ _ <br>[\/color]\\n[color=#ff0000]| (_)  V  V | (_) |<br>[\/color]\\n[color=#ff0000]&nbsp;&nbsp;___\/ _\/_\/ ___\/<br>[\/color]\\n[color=#ff0000]\u208a\u02da\u22b9 \u1c14[\/color][color=#ff7f00]\u208a\u02da\u22b9 \u1c14[\/color][color=#ffff00]\u208a\u02da\u22b9 \u1c14[\/color][color=#00ff00]\u208a\u02da\u22b9 \u1c14[\/color][color=#0000ff]\u208a\u02da\u22b9 \u1c14[\/color][color=#4b0082]\u208a\u02da\u22b9 \u1c14[\/color][color=#8b00ff]\u208a\u02da\u22b9 \u1c14[\/color]\\n[b][color=purple]         \u2618\ufe0f AVAILABLE COMMANDS[\/color][\/b]\\n[color=#ff0000]\u208a\u02da\u22b9 \u1c14[\/color][color=#ff7f00]\u208a\u02da\u22b9 \u1c14[\/color][color=#ffff00]\u208a\u02da\u22b9 \u1c14[\/color][color=#00ff00]\u208a\u02da\u22b9 \u1c14[\/color][color=#0000ff]\u208a\u02da\u22b9 \u1c14[\/color][color=#4b0082]\u208a\u02da\u22b9 \u1c14[\/color][color=#8b00ff]\u208a\u02da\u22b9 \u1c14[\/color]<br>\\n\\n[b][color=#7fff00] \ud83c\udfb2 GAMES & FUN [\/color][\/b]\\n<br>\\n[b][color=#9933ff]\/roll[\/color][\/b]\\n  [color=#00aa00]\u279c[\/color] roll a dice (default: 6 sides)\\n  [color=red]###example### :[\/color] [i]\/roll 20[\/i]\\n<br>\\n[b][color=#9933ff]\/grow[\/color][\/b]\\n  [color=#00aa00]\u279c[\/color] test your luck with random sizes!\\n  [color=red]###example### :[\/color] [i]\/grow[\/i]\\n<br>\\n[b][color=#9933ff]\/rps[\/color][\/b] [i][color=purple]<rock|paper|scissors>[\/color][\/i]\\n  [color=#00aa00]\u279c[\/color] play rock paper scissors vs bot\\n  [color=red]###example### :[\/color] [i]\/rps rock[\/i]<br>\\n\\n[b][color=#9933ff]\/ttt[\/color][\/b] [i][color=purple]<1-9>[\/color][\/i]\\n  [color=#00aa00]\u279c[\/color] play tic-tac-toe (positions 1-9)\\n  [color=red]###example### :[\/color] [i]\/ttt 5[\/i]<br>\\n\\n[b][color=#9933ff]\/flip[\/color][\/b]\\n  [color=#00aa00]\u279c[\/color] flip a coin (heads or tails)\\n  [color=red]###example### :[\/color] [i]\/flip[\/i]\\n<br>\\n[b][color=#9933ff]\/8ball[\/color][\/b] [i][color=purple]<question>[\/color][\/i]\\n  [color=#00aa00]\u279c[\/color] ask the Magic 8-Ball anything\\n  [color=red]###example### :[\/color] [i]\/8ball Will I win?[\/i]\\n<br>\\n[b][color=#9933ff]\/slots[\/color][\/b]\\n  [color=#00aa00]\u279c[\/color] try your luck on the slot machine!\\n  [color=red]###example### :[\/color] [i]\/slots[\/i]\\n<br>\\n[b][color=#7fff00]\ud83d\udd27 UTILITIES [\/color][\/b]\\n<br>\\n[b][color=#9933ff]\/roll[\/color][\/b] [i][color=purple]<min> <max>[\/color][\/i]\\n  [color=#00aa00]\u279c[\/color] generate random number in range\\n  [color=red]###example### :[\/color] [i]\/random 1 100[\/i]\\n<br>\\n[b][color=#9933ff]\/time[\/color][\/b]\\n  [color=#00aa00]\u279c[\/color] Display current date and time\\n  [color=red]###example### :[\/color] [i]\/time[\/i]\\n<br>\\n[b][color=#9933ff]\/calc[\/color][\/b] [i][color=purple]<expression>[\/color][\/i]\\n  [color=#00aa00]\u279c[\/color] calculate mathematical expressions\\n  [color=red]###example### :[\/color] [i]\/calc 5 + 3 * 2[\/i]\\n<br>\\n[b][color=#9933ff]\/ascii[\/color][\/b]\\n  [color=#00aa00]\u279c[\/color] toggle ASCII character animations\\n  [color=red]###example### :[\/color] [i]\/ascii[\/i]\\n<br>\\n[b][color=#9933ff]\/status[\/color][\/b] [i][color=purple]<online|away|dnd|idle>[\/color][\/i]\\n  [color=#00aa00]\u279c[\/color] set your online status mode\\n  [color=red]###example### :[\/color] [i]\/status away[\/i]\\n<br>\\n[b][color=#9933ff]\/shrug[\/color][\/b]\\n  [color=#00aa00]\u279c[\/color] send the classic shrug emoticon\\n  [color=red]###example### :[\/color] [i]\/shrug[\/i]\\n<br>\\n[b][color=#9933ff]\/tableflip[\/color][\/b]\\n  [color=#00aa00]\u279c[\/color] express your frustration dramatically\\n  [color=red]###example### :[\/color] [i]\/tableflip[\/i]\\n<br>\\n[b][color=#9933ff]\/away[\/color][\/b] [i][color=purple]<message>[\/color][\/i]\\n  [color=#00aa00]\u279c[\/color] set away message (auto-responds to mentions)\\n  [color=red]###example### :[\/color] [i]\/away Be back in 30 minutes[\/i]\\n<br>\\n[b][color=#9933ff]\/veesays[\/color][\/b] [i][color=purple]<message>[\/color][\/i]\\n  [color=#00aa00]\u279c[\/color] cute ASCII character says your message\\n  [color=red]###example### :[\/color] [i]\/veesays Hello everyone![\/i]\\n<br>\\n[b][color=#7fff00]\u2139\ufe0f INFO & HELP [\/color][\/b]\\n<br>\\n[b][color=#9933ff]\/help[\/color][\/b]\\n  [color=#00aa00]\u279c[\/color] show this help menu\\n  [color=red]###example### :[\/color] [i]\/help[\/i]\\n<br>\\n[b][color=#9933ff]\/about[\/color][\/b]\\n  [color=#00aa00]\u279c[\/color] learn about owo chatroom\\n  [color=red]###example### :[\/color] [i]\/about[\/i]\\n<br><br>\\n[color=#0066cc]<hr style='border: 0; border-top: 2px dashed hotpink;'><br>[\/color]\\n\/\/\/operator\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/<br>\\n\/\/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\/\/<br>\\n\/\/  [ vee - owner     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; \/\/<br>\\n\/\/  [ email - vee@child.pizza] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; \/\/<br>\\n\/\/  [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; \/\/<br>\\n\/\/  [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;BQ84r2TbaFwctH5sK7SJ1weTJG2qQRF ]&nbsp;&nbsp; \/\/<br>\\n\/\/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\/\/<br>\\n\/\/\/donate\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/<br>\\n\/\/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\/\/<br>\\n\/\/  [ darkpassenger ] [ alien ] [ Atlantis ] &nbsp;&nbsp; \/\/<br>\\n\/\/  [ diego ] [ kb ] [ ninja ] [ DruG ]      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; \/\/<br>\\n\/\/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\/\/<br>\\n\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/<br> \\n[i][color=white]<span style='background:linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet)'>Tip: Commands are case-insensitive!<\/span>[\/color][\/i]\",\"encrypted\":false,\"timestamp\":1764100039448}",
+            "user": {
+                "id": "FMNhgzpN9K",
+                "name": "\u540d\u7121\u3057\u3055\u3093",
+                "pfp": "",
+                "messageIcon": "gif\/bUUhIqz.gif",
+                "nameTheme": "default"
+            },
+            "timestamp": "1764100039448",
+            "encrypted": false,
+            "date": "2025-11-25 19:47:19"
+        },
+        {
+            "id": "msg_692607d96d7ca",
+            "text": "{\"text\":\"<img src='come-in.gif'><br>[b][color=#FF77B4] welcome to owo![\/color][\/b]\\n\\n<br>\\n\\n<br>[b]rmbr:[\/b]\\n<br>you know those chat apps with too many features?<br>ye this isnt one of them.<br>this app does basically one thing:<br>lets u talk to people.<br>kewl people.<br>just pure old-school chatting with a sprinkle of chaos.<br>enjoy. or dont.idc im not ur mom.\\n<br>[i]Type \/help to see all available commands![\/i]<br>\",\"encrypted\":false,\"timestamp\":1764100057135}",
+            "user": {
+                "id": "FMNhgzpN9K",
+                "name": "\u540d\u7121\u3057\u3055\u3093",
+                "pfp": "",
+                "messageIcon": "gif\/bUUhIqz.gif",
+                "nameTheme": "default"
+            },
+            "timestamp": "1764100057135",
+            "encrypted": false,
+            "date": "2025-11-25 19:47:37"
+        },
+        {
+            "id": "msg_692607edb6e49",
+            "text": "{\"text\":\":)\",\"encrypted\":false,\"timestamp\":1764100077431}",
+            "user": {
+                "id": "FMNhgzpN9K",
+                "name": "\u540d\u7121\u3057\u3055\u3093",
+                "pfp": "",
+                "messageIcon": "gif\/bUUhIqz.gif",
+                "nameTheme": "default"
+            },
+            "timestamp": "1764100077431",
+            "encrypted": false,
+            "date": "2025-11-25 19:47:57"
+        },
+        {
+            "id": "msg_692607f979cde",
+            "text": "{\"text\":\"im sad :(\",\"encrypted\":false,\"timestamp\":1764100088935}",
+            "user": {
+                "id": "FMNhgzpN9K",
+                "name": "\u540d\u7121\u3057\u3055\u3093",
+                "pfp": "",
+                "messageIcon": "gif\/bUUhIqz.gif",
+                "nameTheme": "default"
+            },
+            "timestamp": "1764100088935",
+            "encrypted": false,
+            "date": "2025-11-25 19:48:08"
+        },
+        {
+            "id": "msg_6926ad4b02934",
+            "text": "{\"text\":\"\ud83e\udd5e\",\"encrypted\":false,\"timestamp\":1764142410134}",
+            "user": {
+                "id": "k9LFyy9FUc",
+                "name": "\u901a\u308a\u3059\u304c\u308a",
+                "pfp": "",
+                "messageIcon": "gif\/jfbXbLu.gif",
+                "nameTheme": "default"
+            },
+            "timestamp": "1764142410134",
+            "encrypted": false,
+            "date": "2025-11-26 07:33:30"
+        },
+        {
+            "id": "msg_6926b525d9b32",
+            "text": "{\"text\":\"meow\",\"encrypted\":false,\"timestamp\":1764144421619,\"replyTo\":{\"username\":\"\u540d\u7121\u3057\u3055\u3093\",\"text\":\"<img src='come-in.gif'><br> welcome to owo!\\n\\n<br>\\n\"}}",
+            "user": {
+                "id": "cOmNxcRidz",
+                "name": "\u3072\u304d\u3053\u3082\u308a",
+                "pfp": "",
+                "messageIcon": "gif\/jfbXbLu.gif",
+                "nameTheme": "default"
+            },
+            "timestamp": "1764144421619",
+            "encrypted": false,
+            "date": "2025-11-26 08:07:01"
+        }
+    ],
+    "metadata": {
+        "created": "",
+        "last_updated": "2025-11-26 08:07:01",
+        "total_messages": 13
+    }
+}
